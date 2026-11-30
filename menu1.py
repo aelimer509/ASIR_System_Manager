@@ -39,6 +39,8 @@ while True:
                 except Exception:
                     print(f"Ocurrió un error al crear la carpeta")
             input("Pulse enter para continuar...")
-
-        case _:
+        case "0":
             break
+        case _:
+            print("Opción no válida")
+            input("Pulse enter para continuar...")

@@ -11,7 +11,7 @@ def mostrar_menu():
     print("2. Gestión de archivos y copias")
     print("3. Monitorización del equipo")
     print("0. Salir")
-    opcion=str(input("Seleccione una opción: "))
+    opcion=str(input("Deme una opción: "))
     return opcion
 
 while True:
