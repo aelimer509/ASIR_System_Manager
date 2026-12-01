@@ -1,9 +1,10 @@
+from os import system
 import menu1
 import menu2
 import menu3
 
-def mostrar_menu():
-    os.system("clear")
+def menu_principal():
+    system("clear")
     print("====================================")
     print("      ASIR SYSTEM MANAGER v0.1      ")
     print("====================================")
@@ -15,16 +16,16 @@ def mostrar_menu():
     return opcion
 
 while True:
-    match mostrar_menu():
+    match menu_principal():
         case "1":
-            print("Información del sistema")
+            menu1.mostrar_menu()
         case "2":
-            print("Gestión de archivos y copias")
+            menu2.mostrar_menu()
         case "3":
-            print("Monitorización del equipo")
+            menu3.mostrar_menu()
         case "0":
-            print(Saliendo...)
+            print("Hasta pronto")
             break
         case _:
-            print("Opción no válida)
-
+            print("Opción no válida")
+            input("Pulse enter para continuar: ")
