@@ -34,8 +34,8 @@ def mostrar_menu():
                 print("Copiar achivo con metadatos")
                 origen=os.path.join("laboratorio","ejemplo.txt")
                 destino=os.path.join("laboratorio","salidas")
-                os.makedirs(destino, exist_ok=True) # Con "exist_ok=True" si salidas no existe, lo crea. Similar en bash a "mkdir -p carpeta"
-                
+                # Con "exist_ok=True" si salidas no existe, lo crea. Similar en bash a "mkdir -p carpeta"
+                os.makedirs(destino, exist_ok=True) 
                 if os.path.exists(origen):
                     try:
                         shutil.copy2(origen,destino)
@@ -48,7 +48,8 @@ def mostrar_menu():
             case "3":
                 print("Consultar el espacio total, utilizado y libre en GiB")
                 ruta_objetivo="laboratorio"
-                uso_disco=shutil.disk_usage(ruta_objetivo) # Almacena una tupla con nombres que contiene tres valores "total", "used" y "free"
+                # Almacena una tupla con nombres que contiene tres valores "total", "used" y "free"
+                uso_disco=shutil.disk_usage(ruta_objetivo) 
                 # Convertimos a GiB dividiendo entre 1024 elevado a 3
                 total_gib = uso_disco.total / (1024**3)
                 usado_gib = uso_disco.used / (1024**3)
@@ -75,5 +76,3 @@ def mostrar_menu():
             case _:
                 print("Opción no válida")
                 input("Pulse enter para continuar...")
-        
-            

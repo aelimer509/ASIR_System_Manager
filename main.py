@@ -4,6 +4,7 @@ import menu2
 import menu3
 
 def menu_principal():
+    # Limpiamos la pantalla del usuario antes de mostrar el menú usando la función system de la librería os
     system("clear")
     print("====================================")
     print("      ASIR SYSTEM MANAGER v0.1      ")
@@ -14,8 +15,9 @@ def menu_principal():
     print("0. Salir")
     opcion=str(input("Deme una opción: "))
     return opcion
-
+# Bucle principal del menu
 while True:
+    # Match-case para evaluar la opción elegida por el usuario
     match menu_principal():
         case "1":
             menu1.mostrar_menu()
