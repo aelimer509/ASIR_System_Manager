@@ -4,7 +4,7 @@ Herramienta de consola hecha en Python para administrar, consultar información 
 
 ## Requisitos
 
-- Sistema operativo Linux (utiliza comandos como `clear`, `ip`, `free`, `df` y `ping`).
+- Sistema operativo GNU/Linux
 - Python 3
 
 ## Librerías utilizadas

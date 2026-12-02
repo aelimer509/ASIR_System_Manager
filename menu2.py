@@ -29,7 +29,7 @@ def mostrar_menu():
                         print("No se pudo copiar el archivo")
                 else:
                     print(f"El archivo de origen {origen} no existe")
-                input("Pulse enter para continuar...")
+                input("Pulse enter para continuar: ")
             case "2":
                 print("Copiar achivo con metadatos")
                 origen=os.path.join("laboratorio","ejemplo.txt")
@@ -44,7 +44,7 @@ def mostrar_menu():
                         print("No se pudo copiar el archivo")
                 else:
                     print(f"El archivo de origen {origen} no existe")
-                input("Pulse enter para continuar...")
+                input("Pulse enter para continuar: ")
             case "3":
                 print("Consultar el espacio total, utilizado y libre en GiB")
                 ruta_objetivo="laboratorio"
@@ -57,7 +57,7 @@ def mostrar_menu():
                 print(f"Total: {total_gib:.2f} GiB")
                 print(f"Usado: {usado_gib:.2f} GiB")
                 print(f"Libre: {libre_gib:.2f} GiB")
-                input("Pulse enter para continuar...")
+                input("Pulse enter para continuar: ")
             case "4":
                 print("Crear archivo ZIP")
                 try:
@@ -75,4 +75,4 @@ def mostrar_menu():
                 break
             case _:
                 print("Opción no válida")
-                input("Pulse enter para continuar...")
+                input("Pulse enter para continuar: ")

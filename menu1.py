@@ -31,7 +31,7 @@ def mostrar_menu():
             case "3":
                 print("Contenido de la carpeta 'laboratorio': ")
                 print(f"{os.listdir('laboratorio')}")
-                input("Pulse enter para continuar...")
+                input("Pulse enter para continuar: ")
             case "4":
                 print("Creando Directorio de Prueba")
 		        # Solicitamos el nombre del directorio a crear al usuario
@@ -49,9 +49,9 @@ def mostrar_menu():
 			        # Si da alguna clase de error (ej. permisos), notificamos al usuario por pantalla
                     except Exception:
                         print(f"Ocurrió un error al crear la carpeta")
-                input("Pulse enter para continuar...")
+                input("Pulse enter para continuar: ")
             case "0":
                 break
             case _:
                 print("Opción no válida")
-                input("Pulse enter para continuar...")
+                input("Pulse enter para continuar: ")
